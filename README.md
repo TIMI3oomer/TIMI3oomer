@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://timi3oomer.github.io"><img src="https://img.shields.io/badge/Portfolio-timi3oomer.github.io-0B1F4D?style=for-the-badge&logo=googlechrome&logoColor=F5EFE0"/></a>
-  <a href="mailto:oalmuhtaeb945@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-E8A33D?style=for-the-badge&logo=gmail&logoColor=0B1F4D"/></a>
-  <a href="https://instagram.com/arcformweb"><img src="https://img.shields.io/badge/Arcform_Studio-@arcformweb-1E3A8A?style=for-the-badge&logo=instagram&logoColor=F5EFE0"/></a>
+  <a href="https://timi3oomer.github.io"><img src="https://img.shields.io/badge/Portfolio-timi3oomer.github.io-1B1718?style=for-the-badge&logo=googlechrome&logoColor=D7E7C5"/></a>
+  <a href="mailto:oalmuhtaeb945@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-8FAE76?style=for-the-badge&logo=gmail&logoColor=141112"/></a>
+  <a href="https://instagram.com/arcformweb"><img src="https://img.shields.io/badge/Arcform_Studio-@arcformweb-9A4E47?style=for-the-badge&logo=instagram&logoColor=F0F7D6"/></a>
 </p>
 
 ### 👋 About me
@@ -60,4 +60,4 @@ const omar = {
   </picture>
 </p>
 
-<p align="center"><sub>Open to internships and freelance projects · avatar and header art made for this profile</sub></p>
+<p align="center"><sub>Open to internships and freelance projects · header and cards drawn for this profile</sub></p>
